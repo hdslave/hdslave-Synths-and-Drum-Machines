@@ -194,7 +194,7 @@ Move through the eight corners of a stereo filter cube on three axes. Sequence c
 
 ## Installation & source
 
-**MPC Sample.** Extract the [plug-in pack](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/latest) and copy its plug-ins into `Melodee/Plugins/hdslave/` on the microSD card. The [0.10.0-hdslave.1 pack](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/tag/v0.10.0-hdslave.1) has all eleven, among them [Anvil 0.9.0](https://github.com/hdslave/hdslave-Anvil-Synth/releases/tag/v0.9.0) (its own [0.10.0 release](https://github.com/hdslave/hdslave-Anvil-Synth/releases/tag/v0.10.0) is newer), Slink 0.9.0 and [Reverie 0.6.6](https://github.com/hdslave/hdslave-Reverie-Synth/releases/tag/v0.6.6).
+**MPC Sample.** Extract the [plug-in pack](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/latest) and copy its plug-ins into `Melodee/Plugins/hdslave/` on the microSD card. The [0.10.0-hdslave.1 pack](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/tag/v0.10.0-hdslave.1) has all eleven, among them [Anvil 0.10.0](https://github.com/hdslave/hdslave-Anvil-Synth/releases/tag/v0.10.0), Slink 0.9.0 and [Reverie 0.6.6](https://github.com/hdslave/hdslave-Reverie-Synth/releases/tag/v0.6.6).
 
 On an instrument track in hdslaveOS, press **B1** on Stage to switch from **PRESETS** to **PANEL**. Load Cortex Filter in an FX slot. Keep Slink’s device filename, `hdslave TB-MPC-3-P-0.clap`, so existing projects can find it.
 
