@@ -1,5 +1,7 @@
 # hdslave Synths & Drum Machines
 
+> **Work in progress.**
+
 Ten instruments and one stereo effect for MPC Sample, macOS and Windows. Slink, Reverie, Anvil and Cortex Filter also have editions for the TORAIZ SP-16 running freesp16.
 
 [Synthesizers](#synthesizers) · [Drums & percussion](#drums--percussion) · [Effects](#effects) · [Installation & source](#installation--source)
