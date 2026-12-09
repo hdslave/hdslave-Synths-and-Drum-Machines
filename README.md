@@ -9,8 +9,8 @@ Ten instruments and one stereo effect for MPC Sample, macOS and Windows. Slink, 
 | Platform | Downloads and builds |
 | --- | --- |
 | **MPC Sample** | [Slink 0.9.25](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.25/Slink-0.9.25-MPC-Sample.zip) · [Reverie 0.6.9](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.9/Reverie-0.6.9-MPC-Sample.zip) · [All eleven plug-ins](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/download/v0.11.0-hdslave.1/hdslave-MPC-Sample-11-Plugins-v0.11.0-hdslave.1-Reverie-0.6.9.zip) or [hdslaveOS with the plug-ins included](https://github.com/hdslave/hdslaveOS/releases/latest) |
-| **SP-16** | [Slink 0.9.25](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.25/Slink-0.9.25-SP-16.zip) · [Reverie 0.4.4-sp16.25](https://github.com/hdslave/hdslave-Reverie-Synth/releases/tag/sp16-v0.4.4-sp16.25) · [Anvil 0.11.4](https://github.com/hdslave/hdslave-Anvil-Synth/releases/tag/v0.11.4) · [Cortex Filter 0.3.9](https://github.com/hdslave/hdslave-Cortex-Filter/releases/tag/v0.3.9) |
-| **macOS & Windows** | [Build all eleven desktop plug-ins](https://github.com/hdslave/hdslave-Synths-and-drum-machines-Mac-Win/blob/main/docs/building.md). Download Slink 0.9.25 for [macOS](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.25/Slink-0.9.25-macOS-universal.zip) or [Windows](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.25/Slink-0.9.25-Windows-x64.zip) in CLAP and VST3 or [Reverie 0.3.15 in CLAP and VST3](https://github.com/hdslave/hdslave-Reverie-Synth/releases/tag/desktop-v0.3.15). |
+| **SP-16** | [Slink 0.9.25](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.25/Slink-0.9.25-SP-16.zip) · [Reverie 0.4.4-sp16.25](https://github.com/hdslave/hdslave-Reverie-Synth/releases/tag/sp16-v0.4.4-sp16.25) · [Anvil 0.11.5](https://github.com/hdslave/hdslave-Anvil-Synth/releases/tag/v0.11.5) · [Cortex Filter 0.3.9](https://github.com/hdslave/hdslave-Cortex-Filter/releases/tag/v0.3.9) |
+| **macOS & Windows** | [Build all eleven desktop plug-ins](https://github.com/hdslave/hdslave-Synths-and-drum-machines-Mac-Win/blob/main/docs/building.md). Download Slink 0.9.25 for [macOS](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.25/Slink-0.9.25-macOS-universal.zip) or [Windows](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.25/Slink-0.9.25-Windows-x64.zip) in CLAP and VST3, [Reverie 0.3.16 in CLAP and VST3](https://github.com/hdslave/hdslave-Reverie-Synth/releases/tag/desktop-v0.3.16) or [Anvil 0.6.0 in CLAP](https://github.com/hdslave/hdslave-Anvil-Synth/releases/tag/desktop-v0.6.0). |
 
 ## Annotated control guides
 
@@ -19,14 +19,14 @@ Select a version to see its interface, labeled controls and parameter assignment
 | Plug-in | MPC Sample | SP-16 | macOS & Windows |
 | --- | --- | --- | --- |
 | Slink | [0.9.25](https://github.com/hdslave/hdslave-Slink-Synth/blob/main/docs/control-guides/mpc/README.md) | [0.9.25](https://github.com/hdslave/hdslave-Slink-Synth/blob/main/docs/slink-sp16-control-map.webp) | [0.9.25](https://github.com/hdslave/hdslave-Slink-Synth/blob/main/docs/slink-desktop-control-map.webp) |
-| Reverie | [0.6.9](https://github.com/hdslave/hdslave-Reverie-Synth/blob/main/docs/control-guides/mpc/README.md) | [0.4.4-sp16.25](https://github.com/hdslave/hdslave-Reverie-Synth/blob/main/docs/control-guides/sp16/README.md) | [0.3.15](https://github.com/hdslave/hdslave-Reverie-Synth/blob/main/docs/control-guides/desktop/README.md) |
+| Reverie | [0.6.9](https://github.com/hdslave/hdslave-Reverie-Synth/blob/main/docs/control-guides/mpc/README.md) | [0.4.4-sp16.25](https://github.com/hdslave/hdslave-Reverie-Synth/blob/main/docs/control-guides/sp16/README.md) | [0.3.16](https://github.com/hdslave/hdslave-Reverie-Synth/blob/main/docs/control-guides/desktop/README.md) |
 | Psychic | [0.3.1](https://github.com/hdslave/hdslave-Psychic-Synth/blob/main/docs/control-guides/mpc/README.md) | — | — |
 | Machine | [0.2.1](https://github.com/hdslave/hdslave-Machine/blob/main/docs/control-guides/mpc/README.md) | — | — |
 | Nexus | [0.1.9](https://github.com/hdslave/hdslave-Nexus-Synth/blob/main/docs/control-guides/mpc/README.md) | — | — |
 | Necronomicon | [0.3.1](https://github.com/hdslave/hdslave-Necronomicon-Synth/blob/main/docs/control-guides/mpc/README.md) | — | — |
-| Anvil | [0.11.4](https://github.com/hdslave/hdslave-Anvil-Synth/blob/main/docs/control-guides/mpc/README.md) | [0.11.4](https://github.com/hdslave/hdslave-Anvil-Synth/blob/main/docs/control-guides/sp16/README.md) | — |
+| Anvil | [0.11.5](https://github.com/hdslave/hdslave-Anvil-Synth/blob/main/docs/control-guides/mpc/README.md) | [0.11.5](https://github.com/hdslave/hdslave-Anvil-Synth/blob/main/docs/control-guides/sp16/README.md) | [0.6.0](https://github.com/hdslave/hdslave-Anvil-Synth/blob/main/mac-clap/README.md) |
 | Foundry | [0.7.0](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/blob/main/docs/control-guides/mpc/README.md) | — | — |
-| MoonBass | [0.2.1](https://github.com/hdslave/hdslave-MoonBass-Synth/blob/main/docs/control-guides/mpc/README.md) | — | — |
+| MoonBass | [0.2.2](https://github.com/hdslave/hdslave-MoonBass-Synth/blob/main/docs/control-guides/mpc/README.md) | — | — |
 | Mystik | [0.4.1](https://github.com/hdslave/hdslave-Mystik-Synth/blob/main/docs/control-guides/mpc/README.md) | — | — |
 | Cortex Filter | [0.3.9](https://github.com/hdslave/hdslave-Cortex-Filter/blob/main/docs/control-guides/mpc/README.md) | [0.3.9](https://github.com/hdslave/hdslave-Cortex-Filter/blob/main/docs/control-guides/sp16/README.md) | — |
 
