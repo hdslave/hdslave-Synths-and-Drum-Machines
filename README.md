@@ -6,14 +6,12 @@
 
 <table>
   <tr>
-    <th scope="col" width="23%">MPC</th>
-    <th scope="col" width="44%">SP-16</th>
-    <th scope="col" width="33%">Desktop</th>
+    <th scope="col" width="22%"><a href="docs/previews/index/mpc.webp">MPC</a></th>
+    <th scope="col" width="45%"><a href="docs/previews/index/sp-16.webp">SP-16</a></th>
+    <th scope="col" width="33%"><a href="docs/previews/index/desktop.webp">Desktop</a></th>
   </tr>
   <tr>
-    <td align="center"><a href="docs/previews/index/mpc.webp"><img src="docs/previews/index/mpc.webp" width="100%" alt="Home screens of all eleven MPC Sample plug-ins"></a></td>
-    <td align="center"><a href="docs/previews/index/sp-16.webp"><img src="docs/previews/index/sp-16.webp" width="100%" alt="SP-16 home screens for Reverie, Anvil, Cortex Filter and Slink"></a></td>
-    <td align="center"><a href="docs/previews/index/desktop.webp"><img src="docs/previews/index/desktop.webp" width="100%" alt="Home screens of all eleven macOS and Windows plug-ins"></a></td>
+    <td colspan="3" align="center"><a href="docs/previews/index/home.webp"><img src="docs/previews/index/home.webp" width="100%" alt="MPC and desktop show the same plug-in on the left and right. The SP-16 cycles through its four home screens in the center."></a></td>
   </tr>
 </table>
 
