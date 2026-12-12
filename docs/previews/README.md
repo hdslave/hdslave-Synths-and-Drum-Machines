@@ -10,7 +10,7 @@ Select a version to open its full-size preview. These are the builds shown in th
 | Reverie | [0.6.9](mpc/reverie.webp) | [0.4.4-sp16.29](sp-16/reverie.webp) | [0.3.16](desktop/reverie.webp) |
 | Kerf | — | [0.6.6](sp-16/kerf.webp) | — |
 | Psychic | [0.3.1](mpc/psychic.webp) | — | [0.1.5](desktop/psychic.webp) |
-| Machine | [0.2.1](mpc/machine.webp) | — | [0.1.5](desktop/machine.webp) |
+| Machine | [0.2.1](mpc/machine.webp) | [0.2.1-sp16.4](sp-16/machine.webp) | [0.1.5](desktop/machine.webp) |
 | Nexus | [0.1.9](mpc/nexus.webp) | — | [0.1.9](desktop/nexus.webp) |
 | Necrono&shy;micon | [0.3.1](mpc/necronomicon.webp) | — | [0.1.7](desktop/necronomicon.webp) |
 | Anvil | [0.11.5](mpc/anvil.webp) | [0.11.5](sp-16/anvil.webp) | [0.6.0](desktop/anvil.webp) |
