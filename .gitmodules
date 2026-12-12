@@ -46,3 +46,7 @@
 	path = Reverie
 	url = https://github.com/hdslave/hdslave-Reverie-Synth.git
 	branch = main
+[submodule "Kerf"]
+	path = Kerf
+	url = https://github.com/hdslave/kerf.git
+	branch = main

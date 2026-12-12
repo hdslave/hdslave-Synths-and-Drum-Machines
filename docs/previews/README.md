@@ -2,12 +2,13 @@
 
 [Back to the collection](../../README.md) · [Downloads and guides](../../README.md#downloads--control-guides)
 
-Select a version to open its full-size preview. These are the builds shown in the December 12, 2026 gallery. A dash means this collection has no SP-16 edition for that plug-in.
+Select a version to open its full-size preview. These are the builds shown in the December 12, 2026 gallery. A dash means this collection has no edition for that platform.
 
 | Plug-in | MPC Sample | SP-16 | Desktop |
 | --- | --- | --- | --- |
 | Slink | [0.9.28](mpc/slink.webp) | [0.9.28](sp-16/slink.webp) | [0.9.28](desktop/slink.webp) |
 | Reverie | [0.6.9](mpc/reverie.webp) | [0.4.4-sp16.29](sp-16/reverie.webp) | [0.3.16](desktop/reverie.webp) |
+| Kerf | — | [0.6.4](sp-16/kerf.webp) | — |
 | Psychic | [0.3.1](mpc/psychic.webp) | — | [0.1.5](desktop/psychic.webp) |
 | Machine | [0.2.1](mpc/machine.webp) | — | [0.1.5](desktop/machine.webp) |
 | Nexus | [0.1.9](mpc/nexus.webp) | — | [0.1.9](desktop/nexus.webp) |
