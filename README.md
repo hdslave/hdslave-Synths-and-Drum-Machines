@@ -225,7 +225,7 @@ Select a version for the ZIP or **Guide** for labeled controls. Some guides show
 | --- | --- | --- |
 | [Slink](#slink) | [0.9.28](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-MPC-Sample.zip) · [Guide](https://github.com/hdslave/hdslave-Slink-Synth/blob/main/docs/control-guides/mpc/README.md) | [0.9.28](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Slink-Synth/blob/main/docs/slink-sp16-control-map.webp) |
 | [Reverie](#reverie) | [0.6.9](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.9/Reverie-0.6.9-MPC-Sample.zip) · [Guide](https://github.com/hdslave/hdslave-Reverie-Synth/blob/v0.6.9/docs/control-guides/mpc/README.md) | [0.4.4-sp16.29](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/sp16-v0.4.4-sp16.29/Reverie-0.4.4-sp16.29-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Reverie-Synth/blob/sp16-v0.4.4-sp16.29/docs/control-guides/sp16/README.md) |
-| [Kerf](#kerf) | — | [0.6.5](https://github.com/hdslave/kerf/releases/download/v0.6.5/hdslave-Kerf-0.6.5-SP16.zip) · [Guide](https://github.com/hdslave/kerf/blob/v0.6.5/README.md#encoders) |
+| [Kerf](#kerf) | — | [0.6.6](https://github.com/hdslave/kerf/releases/download/v0.6.6/hdslave-Kerf-0.6.6-SP16.zip) · [Guide](https://github.com/hdslave/kerf/blob/v0.6.6/README.md#encoders) |
 | [Psychic](#psychic) | [0.3.1](https://github.com/hdslave/hdslave-Psychic-Synth/releases/download/v0.3.1/hdslave-Psychic-MPC-Sample-v0.3.1.zip) · [Guide](https://github.com/hdslave/hdslave-Psychic-Synth/blob/main/docs/control-guides/mpc/README.md) | — |
 | [Machine](#machine) | [0.2.1](https://github.com/hdslave/hdslave-Machine/releases/download/v0.2.1/hdslave-Machine-MPC-Sample-v0.2.1.zip) · [Guide](https://github.com/hdslave/hdslave-Machine/blob/main/docs/control-guides/mpc/README.md) | — |
 | [Nexus](#nexus) | [0.1.9](https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/v0.1.9/hdslave-Nexus-MPC-Sample-v0.1.9.zip) · [Guide](https://github.com/hdslave/hdslave-Nexus-Synth/blob/main/docs/control-guides/mpc/README.md) | — |
@@ -286,6 +286,6 @@ If you'd like to support the work on these plug-ins, you can donate at [ko-fi.co
 
 ## hdslave plug-in license
 
-Kerf’s code is MIT licensed. See [Kerf’s licenses and third-party notices](https://github.com/hdslave/kerf/blob/v0.6.5/release-docs/LICENSES.txt).
+Kerf’s code is MIT licensed. See [Kerf’s licenses and third-party notices](https://github.com/hdslave/kerf/blob/v0.6.6/release-docs/LICENSES.txt).
 
 The other eleven plug-ins use the [hdslave Plug-in License](LICENSE-hdslave-plugins.txt). You may use them to make, perform, record and sell music, including paid client work, without royalties or credit to hdslave. You may share complete, unchanged official releases for free with their notices intact. Selling the software, including it in a paid product or subscription, or distributing a modified version requires prior written permission from hdslave. Third-party components keep their own licenses.
