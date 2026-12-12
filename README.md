@@ -4,11 +4,18 @@
 
 **[Downloads & control guides](#downloads--control-guides)** · [Installation & source](#installation--source) · [Donate](#donate)
 
-<p align="center">
-  <a href="#synthesizers"><img width="32%" src="docs/previews/index/necronomicon.webp" alt="Synthesizers — Necronomicon’s rhythm wheels"></a>
-  <a href="#drums--percussion"><img width="32%" src="docs/previews/index/foundry.webp" alt="Drums and percussion — Foundry’s pad grid"></a>
-  <a href="#effects"><img width="32%" src="docs/previews/index/cortex-filter.webp" alt="Effects — Cortex Filter’s morph cube"></a>
-</p>
+<table>
+  <tr>
+    <th scope="col" width="23%">MPC</th>
+    <th scope="col" width="44%">SP-16</th>
+    <th scope="col" width="33%">Desktop</th>
+  </tr>
+  <tr>
+    <td align="center"><a href="docs/previews/index/mpc.webp"><img src="docs/previews/index/mpc.webp" width="100%" alt="Home screens of all eleven MPC Sample plug-ins"></a></td>
+    <td align="center"><a href="docs/previews/index/sp-16.webp"><img src="docs/previews/index/sp-16.webp" width="100%" alt="SP-16 home screens for Reverie, Anvil, Cortex Filter and Slink"></a></td>
+    <td align="center"><a href="docs/previews/index/desktop.webp"><img src="docs/previews/index/desktop.webp" width="100%" alt="Home screens of all eleven macOS and Windows plug-ins"></a></td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="#synthesizers"><strong>Synthesizers</strong></a> ·
