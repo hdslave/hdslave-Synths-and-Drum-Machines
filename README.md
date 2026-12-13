@@ -77,7 +77,7 @@ Build a bass or lead from two oscillators, a sub and noise. On Play, tap a wavef
     <td align="center"><strong>SP-16 only</strong> · Play and Edit views of the monophonic synth</td>
   </tr>
   <tr>
-    <td align="center"><a href="docs/previews/sp-16/kerf.webp"><img src="docs/previews/sp-16/kerf.webp" width="100%" alt="Kerf on SP-16. Play shows the oscillators, filter and amp envelope. Edit shows the Sound bank and its six encoder assignments."></a></td>
+    <td align="center"><a href="docs/previews/sp-16/kerf.webp"><img src="docs/previews/sp-16/kerf.webp" width="1600" alt="Kerf on SP-16. Play shows the oscillators, filter and amp envelope. Edit shows the Sound bank and its six encoder assignments."></a></td>
   </tr>
 </table>
 
