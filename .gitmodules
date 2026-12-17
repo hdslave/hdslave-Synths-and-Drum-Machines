@@ -50,3 +50,7 @@
 	path = Kerf
 	url = https://github.com/hdslave/kerf.git
 	branch = main
+[submodule "Echelon"]
+	path = Echelon
+	url = https://github.com/hdslave/hdslave-Echelon-Synth.git
+	branch = main

@@ -2,7 +2,7 @@
 
 [Back to the collection](../../README.md) · [Downloads and guides](../../README.md#downloads--control-guides)
 
-Select a version to open its full-size preview. These are the builds shown in the December 12, 2026 gallery, with Cortex Filter's SP-16 tour redrawn on December 15. A dash means this collection has no edition for that platform.
+Select a version to open its full-size preview. These are the builds shown in the December 12, 2026 gallery, with Cortex Filter's SP-16 tour redrawn on December 15 and Echelon's MPC panel added on December 16. A dash means this collection has no edition for that platform.
 
 | Plug-in | MPC Sample | SP-16 | Desktop |
 | --- | --- | --- | --- |
@@ -13,6 +13,7 @@ Select a version to open its full-size preview. These are the builds shown in th
 | Machine | [0.2.1](mpc/machine.webp) | [0.2.1-sp16.4](sp-16/machine.webp) | [0.1.5](desktop/machine.webp) |
 | Nexus | [0.1.9](mpc/nexus.webp) | — | [0.1.9](desktop/nexus.webp) |
 | Necrono&shy;micon | [0.3.1](mpc/necronomicon.webp) | — | [0.1.7](desktop/necronomicon.webp) |
+| Echelon | [0.4.8](mpc/echelon.webp) | — | — |
 | Anvil | [0.11.5](mpc/anvil.webp) | [0.11.5](sp-16/anvil.webp) | [0.6.0](desktop/anvil.webp) |
 | Foundry | [0.7.0](mpc/foundry.webp) | — | [0.6.6](desktop/foundry.webp) |
 | MoonBass | [0.2.2](mpc/moonbass.webp) | — | [0.1.10](desktop/moonbass.webp) |
@@ -21,7 +22,7 @@ Select a version to open its full-size preview. These are the builds shown in th
 
 ## How the panels were captured
 
-- **MPC Sample** — The individual release plug-ins ran in the hdslaveOS 0.11.0-hdslave.1 software host. The recordings show the 320 × 240 display during playback and editing.
+- **MPC Sample** — The individual release plug-ins ran in the hdslaveOS 0.11.0-hdslave.1 software host. Echelon has no release yet: its panel shows the build of its pushed commit 0.4.8. The recordings show the 320 × 240 display during playback and editing.
 - **SP-16** — Each tour cycles through 780 × 285 screens rendered by the ARM plug-in under QEMU. The images show the plug-in canvas without the surrounding DriftOS controls.
 - **Desktop** — The recordings show CLAP editors running on macOS. Slink, Reverie and Anvil use the desktop release versions. The other eight use the desktop source pinned by this collection.
 
