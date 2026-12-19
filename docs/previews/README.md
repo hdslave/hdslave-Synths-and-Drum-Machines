@@ -2,7 +2,7 @@
 
 [Back to the collection](../../README.md) · [Downloads and guides](../../README.md#downloads--control-guides)
 
-Select a version to open its full-size preview. These are the builds shown in the December 12, 2026 gallery, with Cortex Filter's SP-16 tour redrawn on December 15 and Echelon's MPC panel added on December 16. A dash means this collection has no edition for that platform.
+Select a version to open its full-size preview. The table includes the December 12, 2026 gallery and later additions. A dash indicates that this gallery has no preview for that platform.
 
 | Plug-in | MPC Sample | SP-16 | Desktop |
 | --- | --- | --- | --- |
@@ -19,6 +19,7 @@ Select a version to open its full-size preview. These are the builds shown in th
 | MoonBass | [0.2.2](mpc/moonbass.webp) | — | [0.1.10](desktop/moonbass.webp) |
 | Mystik | [0.4.1](mpc/mystik.webp) | — | [0.2.6](desktop/mystik.webp) |
 | Cortex Filter | [0.3.10](mpc/cortex-filter.webp) | [0.4.0](sp-16/cortex-filter.webp) | [0.3.4](desktop/cortex-filter.webp) |
+| Zilla | — | [0.4.5](sp-16/zilla.webp) | — |
 
 ## How the panels were captured
 

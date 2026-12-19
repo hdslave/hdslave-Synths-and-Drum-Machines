@@ -255,6 +255,15 @@ Move through the eight corners of a stereo filter cube on three axes. Sequence c
 
 Shape vocals, drums or other inputs in three modes. Retro combines two analog-style filter banks, Future covers smooth digital vocoding, and Robo handles robotic voice and short feedback delays. The SP-16 panel maps six controls to the hardware encoders, with two XY pads and a routing page for the modulator and carrier. [Zilla 0.4.5 release](https://github.com/hdslave/Zilla/releases/tag/v0.4.5)
 
+<table>
+  <tr>
+    <td align="center"><strong>SP-16</strong> · Future mode with Knobs, XY Pads and Send Split routing</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="docs/previews/sp-16/zilla.webp"><img src="docs/previews/sp-16/zilla.webp" width="780" alt="Zilla’s Crystal Choir preset on SP-16. Six labeled knobs, two XY pads, and the modulator and carrier inputs."></a></td>
+  </tr>
+</table>
+
 <a id="annotated-control-guides"></a>
 
 ## Downloads & control guides
