@@ -54,3 +54,7 @@
 	path = Echelon
 	url = https://github.com/hdslave/hdslave-Echelon-Synth.git
 	branch = main
+[submodule "Zilla"]
+	path = Zilla
+	url = https://github.com/hdslave/Zilla.git
+	branch = main
