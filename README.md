@@ -290,7 +290,7 @@ Select a version for the ZIP or **Guide** for labeled controls. Some guides show
 
 **[All eleven MPC plug-ins](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/download/v0.11.0-hdslave.1/hdslave-MPC-Sample-11-Plugins-v0.11.0-hdslave.1-Reverie-0.6.9.zip)** · [Pack contents and checksum](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/tag/v0.11.0-hdslave.1) · [hdslaveOS with plug-ins](https://github.com/hdslave/hdslaveOS/releases/latest)
 
-**Eight plug-ins have newer individual downloads above.** The pack for hdslaveOS 0.11.0-hdslave.1 includes Slink 0.9.21, Anvil 0.11.1 and Cortex Filter 0.3.7.
+**Nine plug-ins have newer individual downloads above.** The pack for hdslaveOS 0.11.0-hdslave.1 includes Foundry 0.7.0, Slink 0.9.21, Anvil 0.11.1 and Cortex Filter 0.3.7.
 
 ### macOS and Windows
 
