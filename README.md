@@ -3,7 +3,7 @@
 **Work in progress.** Twelve instruments and two effects across four platforms.
 
 - **MPC Sample** has eleven instruments and one stereo effect. **macOS** and **Windows** each have ten instruments and Cortex Filter. [Zilla](#zilla) also has a macOS build for Apple Silicon.
-- **SP-16** with [DriftOS](https://github.com/hdslave/DriftOS) has eight plug-in downloads in this collection, including the [Zilla](#zilla) vocoder and the SP-16 exclusive [Kerf](#kerf).
+- **SP-16** with [DriftOS](https://github.com/hdslave/DriftOS) has twelve plug-in downloads in this collection, including the [Zilla](#zilla) vocoder and the SP-16 exclusive [Kerf](#kerf).
 
 **[Downloads & control guides](#downloads--control-guides)** · [Installation & source](#installation--source) · [Donate](#donate)
 
@@ -119,7 +119,7 @@ Switch among 18 engines, from four-operator FM and an eight-slot drum kit to plu
 
 ### [Nexus](https://github.com/hdslave/hdslave-Nexus-Synth)
 
-Play all 24 Plaits oscillator models across eight voices. Route velocity to timbre for accents, stack voices in unison, or use two envelopes and two LFOs to animate a held chord.
+Play all 24 Plaits oscillator models across eight voices. Route velocity to timbre for accents, stack voices in unison, or use two envelopes and two LFOs to animate a held chord. The SP-16 build plays four voices.
 
 <table>
   <tr>
@@ -129,6 +129,12 @@ Play all 24 Plaits oscillator models across eight voices. Route velocity to timb
   <tr>
     <td align="center"><a href="docs/previews/mpc/nexus.webp"><img src="docs/previews/mpc/nexus.webp" width="100%" alt="Nexus on MPC Sample. Virtual Analog model, voice, envelope and LFO pages."></a></td>
     <td align="center"><a href="docs/previews/desktop/nexus.webp"><img src="docs/previews/desktop/nexus.webp" width="100%" alt="Nexus on macOS and Windows. Macro oscillator, envelopes, LFOs and modulation controls."></a></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><strong>SP-16</strong> · Model, low-pass gate, voice, envelope, LFO, cycle and modulation pages</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><a href="docs/previews/sp-16/nexus.webp"><img src="docs/previews/sp-16/nexus.webp" width="100%" alt="Nexus on SP-16. Model grid, low-pass gate, voices, envelopes, LFOs, cycling envelope and the two modulation matrices."></a></td>
   </tr>
 </table>
 
@@ -153,10 +159,12 @@ Eight oscillators of one model play as a stack, a chord or a drone. They pass th
 
 <table>
   <tr>
-    <th scope="col" width="40%">MPC Sample</th>
+    <th scope="col" width="33%">MPC Sample</th>
+    <th scope="col" width="67%">SP-16</th>
   </tr>
   <tr>
     <td align="center"><a href="docs/previews/mpc/echelon.webp"><img src="docs/previews/mpc/echelon.webp" width="100%" alt="Echelon on MPC Sample. The strands move on PLAY while notes sound, then the STEPS and KEYS pages."></a></td>
+    <td align="center"><a href="docs/previews/sp-16/echelon.webp"><img src="docs/previews/sp-16/echelon.webp" width="100%" alt="Echelon on SP-16. Perform, Steps, Keys and Sound pages."></a></td>
   </tr>
 </table>
 
@@ -196,6 +204,12 @@ Each of the 16 pads has its own drum voice, with a choice of 808, 909 or 606 mod
     <td align="center"><a href="docs/previews/mpc/foundry.webp"><img src="docs/previews/mpc/foundry.webp" width="100%" alt="Foundry on MPC Sample. Drum hits lighting up the pad grid and timeline."></a></td>
     <td align="center"><a href="docs/previews/desktop/foundry.webp"><img src="docs/previews/desktop/foundry.webp" width="100%" alt="Foundry on macOS and Windows. Kit playback with individual drum controls."></a></td>
   </tr>
+  <tr>
+    <td colspan="2" align="center"><strong>SP-16</strong> · Voice, circuit, Mix and Live pages</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><a href="docs/previews/sp-16/foundry.webp"><img src="docs/previews/sp-16/foundry.webp" width="100%" alt="Foundry on SP-16. Bass and snare drum controls beside the 16 touch pads, then the mixer and the Live page."></a></td>
+  </tr>
 </table>
 
 ### [MoonBass](https://github.com/hdslave/hdslave-MoonBass-Synth)
@@ -211,6 +225,12 @@ Build a kick from its pitch sweep, harmonics, noise and decay. The Orbital Impac
     <td align="center"><a href="docs/previews/mpc/moonbass.webp"><img src="docs/previews/mpc/moonbass.webp" width="100%" alt="MoonBass on MPC Sample. Kick hits and the pitch and amplitude curves on Orbital Impact."></a></td>
     <td align="center"><a href="docs/previews/desktop/moonbass.webp"><img src="docs/previews/desktop/moonbass.webp" width="100%" alt="MoonBass on macOS and Windows. Kick synthesis controls and Orbital Impact display."></a></td>
   </tr>
+  <tr>
+    <td colspan="2" align="center"><strong>SP-16</strong> · Kick, Tone, Metal + Keys, LFO, CV and envelope pages</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><a href="docs/previews/sp-16/moonbass.webp"><img src="docs/previews/sp-16/moonbass.webp" width="100%" alt="MoonBass on SP-16. A kick hit on the moon, the pitch and amplitude graphs, and the tone, metal, LFO, CV and envelope pages."></a></td>
+  </tr>
 </table>
 
 ### [Mystik](https://github.com/hdslave/hdslave-Mystik-Synth)
@@ -225,6 +245,12 @@ Play eight hand strokes on nine modeled drum bodies, from tabla to iron bell. A 
   <tr>
     <td align="center"><a href="docs/previews/mpc/mystik.webp"><img src="docs/previews/mpc/mystik.webp" width="100%" alt="Mystik on MPC Sample. Hand drum playback, step sequencer and gate controls."></a></td>
     <td align="center"><a href="docs/previews/desktop/mystik.webp"><img src="docs/previews/desktop/mystik.webp" width="100%" alt="Mystik on macOS and Windows. Percussion voices, step sequencer and low-pass gate."></a></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><strong>SP-16</strong> · Play, Steps, Skin, Osc, Gate, FX, Mode and Generate pages</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><a href="docs/previews/sp-16/mystik.webp"><img src="docs/previews/sp-16/mystik.webp" width="100%" alt="Mystik on SP-16. Play page, 16 steps in four lanes, drum skin, oscillator, gate, effects, sequencer modes and pattern generator."></a></td>
   </tr>
 </table>
 
@@ -274,23 +300,24 @@ Select a version for the ZIP or **Guide** for labeled controls. Some guides show
 
 | Plug-in | MPC Sample | SP-16 |
 | --- | --- | --- |
-| [Slink](#slink) | [0.9.28](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-MPC-Sample.zip) · [Guide](https://github.com/hdslave/hdslave-Slink-Synth/blob/main/docs/control-guides/mpc/README.md) | [0.9.28](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Slink-Synth/blob/main/docs/slink-sp16-control-map.webp) |
+| [Slink](#slink) | [0.9.31](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.31/hdslave-Slink-MPC-Sample-v0.9.31.zip) · [Guide](https://github.com/hdslave/hdslave-Slink-Synth/blob/v0.9.31/docs/control-guides/mpc/README.md) | [0.9.31](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/sp16-v0.9.31/Slink-0.9.31-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Slink-Synth/blob/sp16-v0.9.31/docs/slink-sp16-control-map.webp) |
 | [Reverie](#reverie) | [0.6.9](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.9/Reverie-0.6.9-MPC-Sample.zip) · [Guide](https://github.com/hdslave/hdslave-Reverie-Synth/blob/v0.6.9/docs/control-guides/mpc/README.md) | [0.4.4-sp16.29](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/sp16-v0.4.4-sp16.29/Reverie-0.4.4-sp16.29-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Reverie-Synth/blob/sp16-v0.4.4-sp16.29/docs/control-guides/sp16/README.md) |
-| [Kerf](#kerf) | — | [0.6.6](https://github.com/hdslave/kerf/releases/download/v0.6.6/hdslave-Kerf-0.6.6-SP16.zip) · [Guide](https://github.com/hdslave/kerf/blob/v0.6.6/README.md#encoders) |
+| [Kerf](#kerf) | — | [0.6.8](https://github.com/hdslave/kerf/releases/download/v0.6.8/hdslave-Kerf-0.6.8-SP16.zip) · [Guide](https://github.com/hdslave/kerf/blob/v0.6.8/README.md#encoders) |
 | [Psychic](#psychic) | [0.3.1](https://github.com/hdslave/hdslave-Psychic-Synth/releases/download/v0.3.1/hdslave-Psychic-MPC-Sample-v0.3.1.zip) · [Guide](https://github.com/hdslave/hdslave-Psychic-Synth/blob/main/docs/control-guides/mpc/README.md) | — |
-| [Machine](#machine) | [0.2.1](https://github.com/hdslave/hdslave-Machine/releases/download/v0.2.1/hdslave-Machine-MPC-Sample-v0.2.1.zip) · [Guide](https://github.com/hdslave/hdslave-Machine/blob/main/docs/control-guides/mpc/README.md) | [0.2.1-sp16.4](https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.1-sp16.4/Machine-0.2.1-sp16.4-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Machine/blob/sp16-v0.2.1-sp16.4/docs/control-guides/sp16/README.md) |
-| [Nexus](#nexus) | [0.1.9](https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/v0.1.9/hdslave-Nexus-MPC-Sample-v0.1.9.zip) · [Guide](https://github.com/hdslave/hdslave-Nexus-Synth/blob/main/docs/control-guides/mpc/README.md) | — |
+| [Machine](#machine) | [0.2.2](https://github.com/hdslave/hdslave-Machine/releases/download/v0.2.2/hdslave-Machine-MPC-Sample-v0.2.2.zip) · [Guide](https://github.com/hdslave/hdslave-Machine/blob/v0.2.2/docs/control-guides/mpc/README.md) | [0.2.2-sp16.1](https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.2-sp16.1/Machine-0.2.2-sp16.1-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Machine/blob/sp16-v0.2.2-sp16.1/docs/control-guides/sp16/README.md) |
+| [Nexus](#nexus) | [0.1.11](https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/v0.1.11/hdslave-Nexus-MPC-Sample-v0.1.11.zip) · [Guide](https://github.com/hdslave/hdslave-Nexus-Synth/blob/v0.1.11/docs/control-guides/mpc/README.md) | [0.1.11-sp16.1](https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/sp16-v0.1.11-sp16.1/Nexus-0.1.11-sp16.1-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Nexus-Synth/blob/sp16-v0.1.11-sp16.1/docs/control-guides/sp16/README.md) |
 | [Necrono&shy;micon](#necronomicon) | [0.3.1](https://github.com/hdslave/hdslave-Necronomicon-Synth/releases/download/v0.3.1/hdslave-Necronomicon-MPC-Sample-v0.3.1.zip) · [Guide](https://github.com/hdslave/hdslave-Necronomicon-Synth/blob/main/docs/control-guides/mpc/README.md) | — |
-| [Anvil](#anvil) | [0.11.5](https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.5/hdslave-Anvil-MPC-Sample-v0.11.5.zip) · [Guide](https://github.com/hdslave/hdslave-Anvil-Synth/blob/main/docs/control-guides/mpc/README.md) | [0.11.5](https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.5/hdslave-Anvil-freesp16-0.11.5.zip) · [Guide](https://github.com/hdslave/hdslave-Anvil-Synth/blob/main/docs/control-guides/sp16/README.md) |
-| [Foundry](#foundry) | [0.7.2](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/v0.7.2/hdslave-Foundry-MPC-Sample-v0.7.2.zip) · [Guide](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/blob/main/docs/control-guides/mpc/README.md) | [0.7.2-sp16.3](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.3/Foundry-0.7.2-sp16.3-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/blob/sp16-v0.7.2-sp16.3/docs/control-guides/sp16/README.md) |
-| [MoonBass](#moonbass) | [0.2.2](https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/v0.2.2/hdslave-MoonBass-MPC-Sample-v0.2.2.zip) · [Guide](https://github.com/hdslave/hdslave-MoonBass-Synth/blob/main/docs/control-guides/mpc/README.md) | — |
-| [Mystik](#mystik) | [0.4.1](https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/v0.4.1/hdslave-Mystik-MPC-Sample-v0.4.1.zip) · [Guide](https://github.com/hdslave/hdslave-Mystik-Synth/blob/main/docs/control-guides/mpc/README.md) | — |
-| [Cortex Filter](#cortex-filter) | [0.4.0](https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.4.0/hdslave-Cortex-Filter-MPC-Sample-v0.4.0.zip) · [Guide](https://github.com/hdslave/hdslave-Cortex-Filter/blob/main/docs/control-guides/mpc/README.md) | [0.4.0](https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.4.0/hdslave-Cortex-Filter-freesp16-0.4.0.zip) · [Guide](https://github.com/hdslave/hdslave-Cortex-Filter/blob/main/docs/control-guides/sp16/README.md) |
+| [Echelon](#echelon) | [0.4.10](https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/v0.4.10/hdslave-Echelon-MPC-Sample-v0.4.10.zip) · [Guide](https://github.com/hdslave/hdslave-Echelon-Synth/blob/v0.4.10/README.md#mpc-sample-melodeescreen1-320--218) | [0.4.10](https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/sp16-v0.4.10/Echelon-0.4.10-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Echelon-Synth/blob/sp16-v0.4.10/README.md#sp-16-orgsixteenscreen2-and-1-for-older-hosts-780--285) |
+| [Anvil](#anvil) | [0.11.9](https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.9/hdslave-Anvil-MPC-Sample-v0.11.9.zip) · [Guide](https://github.com/hdslave/hdslave-Anvil-Synth/blob/v0.11.9/docs/control-guides/mpc/README.md) | [0.11.10](https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/sp16-v0.11.10/Anvil-0.11.10-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Anvil-Synth/blob/sp16-v0.11.10/docs/control-guides/sp16/README.md) |
+| [Foundry](#foundry) | [0.7.2](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/v0.7.2/hdslave-Foundry-MPC-Sample-v0.7.2.zip) · [Guide](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/blob/v0.7.2/docs/control-guides/mpc/README.md) | [0.7.2-sp16.4](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.4/Foundry-0.7.2-sp16.4-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/blob/sp16-v0.7.2-sp16.4/docs/control-guides/sp16/README.md) |
+| [MoonBass](#moonbass) | [0.2.3](https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/v0.2.3/hdslave-MoonBass-MPC-Sample-v0.2.3.zip) · [Guide](https://github.com/hdslave/hdslave-MoonBass-Synth/blob/v0.2.3/docs/control-guides/mpc/README.md) | [0.2.3-sp16.1](https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/sp16-v0.2.3-sp16.1/MoonBass-0.2.3-sp16.1-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-MoonBass-Synth/blob/sp16-v0.2.3-sp16.1/docs/control-guides/sp16/README.md) |
+| [Mystik](#mystik) | [0.4.2](https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/v0.4.2/hdslave-Mystik-MPC-Sample-v0.4.2.zip) · [Guide](https://github.com/hdslave/hdslave-Mystik-Synth/blob/v0.4.2/docs/control-guides/mpc/README.md) | [0.4.2-sp16.1](https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/sp16-v0.4.2-sp16.1/Mystik-0.4.2-sp16.1-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Mystik-Synth/blob/sp16-v0.4.2-sp16.1/docs/sp16/README.md) |
+| [Cortex Filter](#cortex-filter) | [0.4.2](https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.4.2/hdslave-Cortex-Filter-MPC-Sample-v0.4.2.zip) · [Guide](https://github.com/hdslave/hdslave-Cortex-Filter/blob/v0.4.2/docs/control-guides/mpc/README.md) | [0.4.2](https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/sp16-v0.4.2/CortexFilter-0.4.2-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Cortex-Filter/blob/sp16-v0.4.2/docs/control-guides/sp16/README.md) |
 | [Zilla](#zilla) | — | [0.4.5](https://github.com/hdslave/Zilla/releases/download/v0.4.5/Zilla-SP16-0.4.5.zip) · [Guide](https://github.com/hdslave/Zilla/blob/v0.4.5/README.md) |
 
-**[All eleven MPC plug-ins](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/download/v0.11.0-hdslave.1/hdslave-MPC-Sample-11-Plugins-v0.11.0-hdslave.1-Reverie-0.6.9.zip)** · [Pack contents and checksum](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/tag/v0.11.0-hdslave.1) · [hdslaveOS with plug-ins](https://github.com/hdslave/hdslaveOS/releases/latest)
+**[MPC Sample pack of eleven plug-ins](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/download/v0.11.0-hdslave.1/hdslave-MPC-Sample-11-Plugins-v0.11.0-hdslave.1-Reverie-0.6.9.zip)** · [Pack contents and checksum](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/tag/v0.11.0-hdslave.1) · [hdslaveOS with plug-ins](https://github.com/hdslave/hdslaveOS/releases/latest)
 
-**Nine plug-ins have newer individual downloads above.** The pack for hdslaveOS 0.11.0-hdslave.1 includes Foundry 0.7.0, Slink 0.9.21, Anvil 0.11.1 and Cortex Filter 0.3.7.
+**Ten of the eleven have newer individual downloads above, and the pack does not include Echelon.** The pack for hdslaveOS 0.11.0-hdslave.1 includes Foundry 0.7.0, Slink 0.9.21, Anvil 0.11.1 and Cortex Filter 0.3.7. Its Reverie 0.6.9 is the current version.
 
 ### macOS and Windows
 
@@ -298,7 +325,7 @@ Choose CLAP or VST3 where available. The macOS builds are universal unless marke
 
 | Plug-in | macOS | Windows |
 | --- | --- | --- |
-| [Slink 0.9.28](https://github.com/hdslave/hdslave-Slink-Synth/releases/tag/v0.9.28) · [Guide](https://github.com/hdslave/hdslave-Slink-Synth/blob/main/docs/slink-desktop-control-map.webp) | [CLAP](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-macOS-universal-CLAP.zip) · [VST3](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-macOS-universal-VST3.zip) | [CLAP](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-Windows-x64-CLAP.zip) · [VST3](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-Windows-x64-VST3.zip) |
+| [Slink 0.9.28](https://github.com/hdslave/hdslave-Slink-Synth/releases/tag/v0.9.28) · [Guide](https://github.com/hdslave/hdslave-Slink-Synth/blob/v0.9.28/docs/slink-desktop-control-map.webp) | [CLAP](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-macOS-universal-CLAP.zip) · [VST3](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-macOS-universal-VST3.zip) | [CLAP](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-Windows-x64-CLAP.zip) · [VST3](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-Windows-x64-VST3.zip) |
 | [Reverie 0.3.16](https://github.com/hdslave/hdslave-Reverie-Synth/releases/tag/desktop-v0.3.16) · [Guide](https://github.com/hdslave/hdslave-Reverie-Synth/blob/desktop-v0.3.16/docs/control-guides/desktop/README.md) | [CLAP](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.16/Reverie-0.3.16-macOS-universal-CLAP.zip) · [VST3](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.16/Reverie-0.3.16-macOS-universal-VST3.zip) | [CLAP](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.16/Reverie-0.3.16-Windows-x64-CLAP.zip) · [VST3](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.16/Reverie-0.3.16-Windows-x64-VST3.zip) |
 | [Anvil 0.6.0](https://github.com/hdslave/hdslave-Anvil-Synth/releases/tag/desktop-v0.6.0) · [Setup](https://github.com/hdslave/hdslave-Anvil-Synth/blob/desktop-v0.6.0/mac-clap/README.md) | [CLAP](https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/desktop-v0.6.0/hdslave-Anvil-Desktop-0.6.0-macOS-universal-CLAP.zip) | [CLAP](https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/desktop-v0.6.0/hdslave-Anvil-Desktop-0.6.0-Windows-x64-CLAP.zip) |
 | [Zilla 0.4.5](https://github.com/hdslave/Zilla/releases/tag/v0.4.5) | [CLAP (Apple Silicon)](https://github.com/hdslave/Zilla/releases/download/v0.4.5/Zilla-Mac-arm64-0.4.5.zip) | — |
@@ -339,6 +366,6 @@ If you'd like to support the work on these plug-ins, you can donate at [ko-fi.co
 
 ## hdslave plug-in license
 
-Kerf and Zilla are MIT licensed. See their licenses and third-party notices. [Kerf](https://github.com/hdslave/kerf/blob/v0.6.6/release-docs/LICENSES.txt) · [Zilla](https://github.com/hdslave/Zilla/blob/v0.4.5/release-docs/LICENSES.txt)
+Kerf and Zilla are MIT licensed. See their licenses and third-party notices. [Kerf](https://github.com/hdslave/kerf/blob/v0.6.8/release-docs/LICENSES.txt) · [Zilla](https://github.com/hdslave/Zilla/blob/v0.4.5/release-docs/LICENSES.txt)
 
 The other twelve plug-ins use the [hdslave Plug-in License](LICENSE-hdslave-plugins.txt). You may use them to make, perform, record and sell music, including paid client work, without royalties or credit to hdslave. You may share complete, unchanged official releases for free with their notices intact. Selling the software, including it in a paid product or subscription, or distributing a modified version requires prior written permission from hdslave. Third-party components keep their own licenses.
