@@ -62,3 +62,7 @@
 	path = Fonic
 	url = https://github.com/hdslave/Fonic.git
 	branch = main
+[submodule "re-encode"]
+	path = re-encode
+	url = https://github.com/hdslave/hdslave-re-encode.git
+	branch = main

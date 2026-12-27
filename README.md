@@ -1,9 +1,9 @@
 # hdslave Synths & Drum Machines
 
-**Work in progress.** Thirteen instruments and two effects across four platforms.
+**Work in progress.** Thirteen instruments and three effects across four platforms.
 
 - **MPC Sample** has eleven instruments and one stereo effect. **macOS** and **Windows** each have ten instruments and Cortex Filter. [Zilla](#zilla) also has a macOS build for Apple Silicon.
-- **SP-16** with [DriftOS](https://github.com/hdslave/DriftOS) has thirteen plug-in downloads in this collection, including the [Zilla](#zilla) vocoder and the SP-16 exclusive [Kerf](#kerf).
+- **SP-16** with [DriftOS](https://github.com/hdslave/DriftOS) has fourteen plug-in downloads in this collection, including the [Zilla](#zilla) vocoder, the [re:encode](#reencode) memory effect and the SP-16 exclusive [Kerf](#kerf).
 
 **[Downloads & control guides](#downloads--control-guides)** · [Installation & source](#installation--source) · [Donate](#donate)
 
@@ -307,6 +307,21 @@ Shape vocals, drums or other inputs in three modes. Retro combines two analog-st
   </tr>
 </table>
 
+### [re:encode](https://github.com/hdslave/hdslave-re-encode)
+
+Write audio into a short 12-bit memory and bend its read address with two 16-bit instructions across eight switchable cores, from echoes, stutters and reverse to pitch grains, talking vowels and typed formulas. Includes a 0 to 352.8 kHz clock, three-position filter, feedback past 100%, bounce, undo, thirty editable programs, a built-in console and playable note modes on a PLUGIN track.
+
+<table>
+  <tr>
+    <td align="center"><strong>SP-16 only</strong> · Code, Seq core, Clock, Signal, Bank and TTY console pages</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="docs/previews/sp-16/re-encode.webp"><img src="docs/previews/sp-16/re-encode.webp" width="780" alt="re:encode on SP-16. Code instructions, Seq core, Clock, Signal path, Bank and TTY console pages."></a></td>
+  </tr>
+</table>
+
+[View the panel tour](docs/previews/sp-16/re-encode.webp) · [Download re:encode 0.1.0 for SP-16](https://github.com/hdslave/hdslave-re-encode/releases/download/v0.1.0/re-encode-0.1.0-SP-16.zip)
+
 <a id="annotated-control-guides"></a>
 
 ## Downloads & control guides
@@ -332,6 +347,7 @@ Select a version for the ZIP or **Guide** for labeled controls. Some guides show
 | [Mystik](#mystik) | [0.4.3](https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/v0.4.3/hdslave-Mystik-MPC-Sample-v0.4.3.zip) · [Guide](https://github.com/hdslave/hdslave-Mystik-Synth/blob/v0.4.3/docs/control-guides/mpc/README.md) | [0.4.2-sp16.1](https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/sp16-v0.4.2-sp16.1/Mystik-0.4.2-sp16.1-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Mystik-Synth/blob/sp16-v0.4.2-sp16.1/docs/sp16/README.md) |
 | [Cortex Filter](#cortex-filter) | [0.5.1](https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.5.1/hdslave-Cortex-Filter-MPC-Sample-v0.5.1.zip) · [Guide](https://github.com/hdslave/hdslave-Cortex-Filter/blob/v0.5.1/docs/control-guides/mpc/README.md) | [0.4.2](https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/sp16-v0.4.2/CortexFilter-0.4.2-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Cortex-Filter/blob/sp16-v0.4.2/docs/control-guides/sp16/README.md) |
 | [Zilla](#zilla) | — | [0.4.5](https://github.com/hdslave/Zilla/releases/download/v0.4.5/Zilla-SP16-0.4.5.zip) · [Guide](https://github.com/hdslave/Zilla/blob/v0.4.5/README.md) |
+| [re:encode](#reencode) | — | [0.1.0](https://github.com/hdslave/hdslave-re-encode/releases/download/v0.1.0/re-encode-0.1.0-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-re-encode/blob/v0.1.0/README.md) |
 
 **[MPC Sample pack of all twelve plug-ins](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/download/v1.1.0-hdslave.3/hdslave-MPC-Sample-12-Plugins-v1.1.0-hdslave.3.zip)** · [Pack contents and checksum](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/tag/v1.1.0-hdslave.3) · [hdslaveOS with plug-ins](https://github.com/hdslave/hdslaveOS/releases/latest)
 
@@ -354,11 +370,11 @@ Choose CLAP or VST3 where available. The macOS builds are universal unless marke
 
 **MPC Sample** — Copy the extracted plug-in files into `Melodee/Plugins/hdslave/` on the microSD card. Keep Slink’s filename, `hdslave TB-MPC-3-P-0.clap`, so existing projects can find it. On an instrument track in hdslaveOS, press **B1** on Stage to switch from **PRESETS** to **PANEL**. Load Cortex Filter in an FX slot.
 
-**SP-16** — Unzip the package on your computer. For Fonic 0.2.1 and Reverie 0.4.4-sp16.35, copy the `.clap` file and its matching folder into the stick’s existing `Plugins/` folder. For packages that already contain a `Plugins/` folder, copy its contents into the same folder on the stick. In DriftOS, choose **Track Type → Plugin → Select Plugin**, select the instrument and choose **Open UI**. For Cortex Filter or Zilla, tap **+ ADD** in the Device Rack and choose **PLUGIN** in SELECT FX. To use an effect on a send or the master, press **SEND** or **MASTER** in the rack editor, select an empty device and press **FX**. Compatible freesp16 builds offer **Plugin** in an FX1, FX2, Send or Master slot.
+**SP-16** — Unzip the package on your computer. For Fonic 0.2.1, Reverie 0.4.4-sp16.35 and re:encode 0.1.0, copy the `.clap` file and its matching folder into the stick’s existing `Plugins/` folder. For packages that already contain a `Plugins/` folder, copy its contents into the same folder on the stick. In DriftOS, choose **Track Type → Plugin → Select Plugin**, select the instrument and choose **Open UI**. For Cortex Filter, Zilla or re:encode, tap **+ ADD** in the Device Rack and choose **PLUGIN** in SELECT FX. To use an effect on a send or the master, press **SEND** or **MASTER** in the rack editor, select an empty device and press **FX**. Compatible freesp16 builds offer **Plugin** in an FX1, FX2, Send or Master slot.
 
 **macOS and Windows** — See the [desktop guide](https://github.com/hdslave/hdslave-Synths-and-drum-machines-Mac-Win/blob/main/docs/building.md) for installation paths.
 
-**Source** — The fifteen plug-in repositories and hdslaveOS are Git submodules. Their source can be ahead of the published downloads. To update an existing clone after pulling, run `git submodule update --init --recursive`. For a new clone, run the following command.
+**Source** — The sixteen plug-in repositories and hdslaveOS are Git submodules. Their source can be ahead of the published downloads. To update an existing clone after pulling, run `git submodule update --init --recursive`. For a new clone, run the following command.
 
 ```sh
 git clone --recurse-submodules https://github.com/hdslave/hdslave-Synths-and-Drum-Machines.git
@@ -386,4 +402,4 @@ If you'd like to support the work on these plug-ins, you can donate at [ko-fi.co
 
 Fonic, Kerf and Zilla are MIT licensed. See their licenses and third-party notices. [Fonic](https://github.com/hdslave/Fonic/blob/v0.2.1/clap/release-docs/LICENSES.txt) · [Kerf](https://github.com/hdslave/kerf/blob/v0.6.8/release-docs/LICENSES.txt) · [Zilla](https://github.com/hdslave/Zilla/blob/v0.4.5/release-docs/LICENSES.txt)
 
-The other twelve plug-ins use the [hdslave Plug-in License](LICENSE-hdslave-plugins.txt). You may use them to make, perform, record and sell music, including paid client work, without royalties or credit to hdslave. You may share complete, unchanged official releases for free with their notices intact. Selling the software, including it in a paid product or subscription, or distributing a modified version requires prior written permission from hdslave. Third-party components keep their own licenses.
+The other thirteen plug-ins use the [hdslave Plug-in License](LICENSE-hdslave-plugins.txt). You may use them to make, perform, record and sell music, including paid client work, without royalties or credit to hdslave. You may share complete, unchanged official releases for free with their notices intact. Selling the software, including it in a paid product or subscription, or distributing a modified version requires prior written permission from hdslave. Third-party components keep their own licenses.
