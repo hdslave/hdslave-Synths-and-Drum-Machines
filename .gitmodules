@@ -66,3 +66,7 @@
 	path = re-encode
 	url = https://github.com/hdslave/hdslave-re-encode.git
 	branch = main
+[submodule "Spirals"]
+	path = Spirals
+	url = https://github.com/hdslave/hdslave-Spirals.git
+	branch = main
