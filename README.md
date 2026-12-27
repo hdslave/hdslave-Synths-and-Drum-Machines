@@ -1,9 +1,9 @@
 # hdslave Synths & Drum Machines
 
-**Work in progress.** Twelve instruments and two effects across four platforms.
+**Work in progress.** Thirteen instruments and two effects across four platforms.
 
 - **MPC Sample** has eleven instruments and one stereo effect. **macOS** and **Windows** each have ten instruments and Cortex Filter. [Zilla](#zilla) also has a macOS build for Apple Silicon.
-- **SP-16** with [DriftOS](https://github.com/hdslave/DriftOS) has twelve plug-in downloads in this collection, including the [Zilla](#zilla) vocoder and the SP-16 exclusive [Kerf](#kerf).
+- **SP-16** with [DriftOS](https://github.com/hdslave/DriftOS) has thirteen plug-in downloads in this collection, including the [Zilla](#zilla) vocoder and the SP-16 exclusive [Kerf](#kerf).
 
 **[Downloads & control guides](#downloads--control-guides)** · [Installation & source](#installation--source) · [Donate](#donate)
 
@@ -212,6 +212,23 @@ Each of the 16 pads has its own drum voice, with a choice of 808, 909 or 606 mod
   </tr>
 </table>
 
+### [Fonic](https://github.com/hdslave/Fonic)
+
+Shape one drum voice with a pitched oscillator, filtered noise and a pitch sweep, or start with one of 462 presets. Tap **Presets** or the current preset name to switch skins. Fonic remembers your choice on the stick.
+
+<table>
+  <tr><th scope="col">SP-16 · Classic</th></tr>
+  <tr>
+    <td align="center"><a href="docs/previews/sp-16/fonic-classic.png"><img src="docs/previews/sp-16/fonic-classic.png" width="100%" alt="Fonic Classic on the SP-16 with blue dials, a lime Noise tab and the waveform and filter displays."></a></td>
+  </tr>
+  <tr><th scope="col">SP-16 · Desktop skin</th></tr>
+  <tr>
+    <td align="center"><a href="docs/previews/sp-16/fonic-desktop.png"><img src="docs/previews/sp-16/fonic-desktop.png" width="100%" alt="The same drum voice on the SP-16 with the grey Desktop panel, ivory dials and blue pointers."></a></td>
+  </tr>
+</table>
+
+[View the panel tour](docs/previews/sp-16/fonic.webp) · [Download Fonic 0.2.1 for SP-16](https://github.com/hdslave/Fonic/releases/download/v0.2.1/Fonic-0.2.1-SP-16.zip)
+
 ### [MoonBass](https://github.com/hdslave/hdslave-MoonBass-Synth)
 
 Build a kick from its pitch sweep, harmonics, noise and decay. The Orbital Impact panel plots the pitch and amplitude curves as you play, so you can see where the attack ends and the low tail takes over.
@@ -310,6 +327,7 @@ Select a version for the ZIP or **Guide** for labeled controls. Some guides show
 | [Echelon](#echelon) | [0.4.13](https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/v0.4.13/hdslave-Echelon-MPC-Sample-v0.4.13.zip) · [Guide](https://github.com/hdslave/hdslave-Echelon-Synth/blob/v0.4.13/README.md#mpc-sample-melodeescreen1-320--218) | [0.4.10](https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/sp16-v0.4.10/Echelon-0.4.10-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Echelon-Synth/blob/sp16-v0.4.10/README.md#sp-16-orgsixteenscreen2-and-1-for-older-hosts-780--285) |
 | [Anvil](#anvil) | [0.11.11](https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.11/hdslave-Anvil-MPC-Sample-v0.11.11.zip) · [Guide](https://github.com/hdslave/hdslave-Anvil-Synth/blob/v0.11.11/docs/control-guides/mpc/README.md) | [0.11.10](https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/sp16-v0.11.10/Anvil-0.11.10-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Anvil-Synth/blob/sp16-v0.11.10/docs/control-guides/sp16/README.md) |
 | [Foundry](#foundry) | [0.7.3](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/v0.7.3/hdslave-Foundry-MPC-Sample-v0.7.3.zip) · [Guide](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/blob/v0.7.3/docs/control-guides/mpc/README.md) | [0.7.2-sp16.4](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.4/Foundry-0.7.2-sp16.4-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Foundry-Drum-Machine/blob/sp16-v0.7.2-sp16.4/docs/control-guides/sp16/README.md) |
+| [Fonic](#fonic) | — | [0.2.1](https://github.com/hdslave/Fonic/releases/download/v0.2.1/Fonic-0.2.1-SP-16.zip) · [Guide](https://github.com/hdslave/Fonic/blob/v0.2.1/clap/README.md#sp-16-screen) |
 | [MoonBass](#moonbass) | [0.2.4](https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/v0.2.4/hdslave-MoonBass-MPC-Sample-v0.2.4.zip) · [Guide](https://github.com/hdslave/hdslave-MoonBass-Synth/blob/v0.2.4/docs/control-guides/mpc/README.md) | [0.2.3-sp16.1](https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/sp16-v0.2.3-sp16.1/MoonBass-0.2.3-sp16.1-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-MoonBass-Synth/blob/sp16-v0.2.3-sp16.1/docs/control-guides/sp16/README.md) |
 | [Mystik](#mystik) | [0.4.3](https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/v0.4.3/hdslave-Mystik-MPC-Sample-v0.4.3.zip) · [Guide](https://github.com/hdslave/hdslave-Mystik-Synth/blob/v0.4.3/docs/control-guides/mpc/README.md) | [0.4.2-sp16.1](https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/sp16-v0.4.2-sp16.1/Mystik-0.4.2-sp16.1-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Mystik-Synth/blob/sp16-v0.4.2-sp16.1/docs/sp16/README.md) |
 | [Cortex Filter](#cortex-filter) | [0.5.1](https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.5.1/hdslave-Cortex-Filter-MPC-Sample-v0.5.1.zip) · [Guide](https://github.com/hdslave/hdslave-Cortex-Filter/blob/v0.5.1/docs/control-guides/mpc/README.md) | [0.4.2](https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/sp16-v0.4.2/CortexFilter-0.4.2-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Cortex-Filter/blob/sp16-v0.4.2/docs/control-guides/sp16/README.md) |
@@ -336,11 +354,11 @@ Choose CLAP or VST3 where available. The macOS builds are universal unless marke
 
 **MPC Sample** — Copy the extracted plug-in files into `Melodee/Plugins/hdslave/` on the microSD card. Keep Slink’s filename, `hdslave TB-MPC-3-P-0.clap`, so existing projects can find it. On an instrument track in hdslaveOS, press **B1** on Stage to switch from **PRESETS** to **PANEL**. Load Cortex Filter in an FX slot.
 
-**SP-16** — Extract a package to the root of the USB stick so its `.clap` file lands in `Plugins/`. The package of Reverie 0.4.4-sp16.35 has no `Plugins` folder inside: unzip it on your computer, then drag `Reverie.clap` and the `Reverie` folder into the stick’s `Plugins` folder. In DriftOS, choose **Track Type → Plugin → Select Plugin**, select the instrument and choose **Open UI**. For Cortex Filter or Zilla, tap **+ ADD** in the Device Rack and choose **PLUGIN** in SELECT FX. To use an effect on a send or the master, press **SEND** or **MASTER** in the rack editor, select an empty device and press **FX**. Compatible freesp16 builds offer **Plugin** in an FX1, FX2, Send or Master slot.
+**SP-16** — Unzip the package on your computer. For Fonic 0.2.1 and Reverie 0.4.4-sp16.35, copy the `.clap` file and its matching folder into the stick’s existing `Plugins/` folder. For packages that already contain a `Plugins/` folder, copy its contents into the same folder on the stick. In DriftOS, choose **Track Type → Plugin → Select Plugin**, select the instrument and choose **Open UI**. For Cortex Filter or Zilla, tap **+ ADD** in the Device Rack and choose **PLUGIN** in SELECT FX. To use an effect on a send or the master, press **SEND** or **MASTER** in the rack editor, select an empty device and press **FX**. Compatible freesp16 builds offer **Plugin** in an FX1, FX2, Send or Master slot.
 
 **macOS and Windows** — See the [desktop guide](https://github.com/hdslave/hdslave-Synths-and-drum-machines-Mac-Win/blob/main/docs/building.md) for installation paths.
 
-**Source** — The fourteen plug-in repositories and hdslaveOS are Git submodules. Their source can be ahead of the published downloads. To update an existing clone after pulling, run `git submodule update --init --recursive`. For a new clone, run the following command.
+**Source** — The fifteen plug-in repositories and hdslaveOS are Git submodules. Their source can be ahead of the published downloads. To update an existing clone after pulling, run `git submodule update --init --recursive`. For a new clone, run the following command.
 
 ```sh
 git clone --recurse-submodules https://github.com/hdslave/hdslave-Synths-and-Drum-Machines.git
@@ -366,6 +384,6 @@ If you'd like to support the work on these plug-ins, you can donate at [ko-fi.co
 
 ## hdslave plug-in license
 
-Kerf and Zilla are MIT licensed. See their licenses and third-party notices. [Kerf](https://github.com/hdslave/kerf/blob/v0.6.8/release-docs/LICENSES.txt) · [Zilla](https://github.com/hdslave/Zilla/blob/v0.4.5/release-docs/LICENSES.txt)
+Fonic, Kerf and Zilla are MIT licensed. See their licenses and third-party notices. [Fonic](https://github.com/hdslave/Fonic/blob/v0.2.1/clap/release-docs/LICENSES.txt) · [Kerf](https://github.com/hdslave/kerf/blob/v0.6.8/release-docs/LICENSES.txt) · [Zilla](https://github.com/hdslave/Zilla/blob/v0.4.5/release-docs/LICENSES.txt)
 
 The other twelve plug-ins use the [hdslave Plug-in License](LICENSE-hdslave-plugins.txt). You may use them to make, perform, record and sell music, including paid client work, without royalties or credit to hdslave. You may share complete, unchanged official releases for free with their notices intact. Selling the software, including it in a paid product or subscription, or distributing a modified version requires prior written permission from hdslave. Third-party components keep their own licenses.

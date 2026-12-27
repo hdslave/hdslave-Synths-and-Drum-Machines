@@ -16,6 +16,7 @@ Select a version to open its full-size preview. The table includes the December 
 | Echelon | [0.4.8](mpc/echelon.webp) | [0.4.10](sp-16/echelon.webp) | — |
 | Anvil | [0.11.5](mpc/anvil.webp) | [0.11.5](sp-16/anvil.webp) | [0.6.0](desktop/anvil.webp) |
 | Foundry | [0.7.0](mpc/foundry.webp) | [0.7.2-sp16.4](sp-16/foundry.webp) | [0.6.6](desktop/foundry.webp) |
+| Fonic | — | [0.2.1](sp-16/fonic.webp) · [Classic](sp-16/fonic-classic.png) · [Desktop skin](sp-16/fonic-desktop.png) | — |
 | MoonBass | [0.2.2](mpc/moonbass.webp) | [0.2.3-sp16.1](sp-16/moonbass.webp) | [0.1.10](desktop/moonbass.webp) |
 | Mystik | [0.4.1](mpc/mystik.webp) | [0.4.2-sp16.1](sp-16/mystik.webp) | [0.2.6](desktop/mystik.webp) |
 | Cortex Filter | [0.3.10](mpc/cortex-filter.webp) | [0.4.0](sp-16/cortex-filter.webp) | [0.3.4](desktop/cortex-filter.webp) |

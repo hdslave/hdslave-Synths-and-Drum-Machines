@@ -58,3 +58,7 @@
 	path = Zilla
 	url = https://github.com/hdslave/Zilla.git
 	branch = main
+[submodule "Fonic"]
+	path = Fonic
+	url = https://github.com/hdslave/Fonic.git
+	branch = main
