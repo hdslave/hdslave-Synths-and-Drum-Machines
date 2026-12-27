@@ -326,7 +326,16 @@ Write audio into a short 12-bit memory and bend its read address with two 16-bit
 
 Each echo shifts in frequency as it feeds back. Drag across the pad to set the delay and up or down to make the repeats climb or fall. Turn up Smear to blur them into a cloud. Includes 25 presets, from Plain Echo to Steel Plate.
 
-[Download Spirals 0.1.0 for SP-16](https://github.com/hdslave/hdslave-Spirals/releases/download/v0.1.0/Spirals-0.1.0-SP-16.zip)
+<table>
+  <tr>
+    <td align="center"><strong>SP-16 only</strong> · Play, Shift, Echo and LFO tabs</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="docs/previews/sp-16/spirals.webp"><img src="docs/previews/sp-16/spirals.webp" width="780" alt="Spirals on SP-16. The delay and feedback pads, sideband and phase controls, filter curve and LFO."></a></td>
+  </tr>
+</table>
+
+[View the panel tour](docs/previews/sp-16/spirals.webp) · [Download Spirals 0.1.0 for SP-16](https://github.com/hdslave/hdslave-Spirals/releases/download/v0.1.0/Spirals-0.1.0-SP-16.zip)
 
 <a id="annotated-control-guides"></a>
 
