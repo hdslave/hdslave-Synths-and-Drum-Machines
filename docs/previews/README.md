@@ -23,7 +23,7 @@ Select a version to open its full-size preview. The table includes the December 
 | Cortex Filter | [0.3.10](mpc/cortex-filter.webp) | [0.4.0](sp-16/cortex-filter.webp) | [0.3.4](desktop/cortex-filter.webp) |
 | Zilla | — | [0.4.5](sp-16/zilla.webp) | — |
 | re:encode | — | [0.1.0](sp-16/re-encode.webp) | — |
-| Spirals | — | [0.1.1](sp-16/spirals.webp) | — |
+| Spirals | — | [0.2.0](sp-16/spirals.webp) | — |
 
 ## How the panels were captured
 
