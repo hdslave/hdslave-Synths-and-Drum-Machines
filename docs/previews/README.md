@@ -8,6 +8,7 @@ Select a version to open its full-size preview. The table includes the December 
 | --- | --- | --- | --- |
 | Slink | [0.9.28](mpc/slink.webp) | [0.9.28](sp-16/slink.webp) | [0.9.28](desktop/slink.webp) |
 | Reverie | [0.6.9](mpc/reverie.webp) | [0.4.4-sp16.29](sp-16/reverie.webp) | [0.3.16](desktop/reverie.webp) |
+| Mist | — | [0.7.0](sp-16/mist.webp) | — |
 | Kerf | — | [0.6.6](sp-16/kerf.webp) | — |
 | PRO1 | — | [1.2.0](sp-16/pro1.webp) | — |
 | Psychic | [0.3.1](mpc/psychic.webp) | — | [0.1.5](desktop/psychic.webp) |

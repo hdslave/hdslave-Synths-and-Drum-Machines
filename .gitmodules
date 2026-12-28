@@ -74,3 +74,7 @@
 	path = PRO1
 	url = https://github.com/hdslave/PRO8-SP16.git
 	branch = main
+[submodule "Mist"]
+	path = Mist
+	url = https://github.com/hdslave/hdslave-Mist-Synth.git
+	branch = main

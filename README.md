@@ -1,9 +1,9 @@
 # hdslave Synths & Drum Machines
 
-**Work in progress.** Fourteen instruments and four effects across four platforms.
+**Work in progress.** Fifteen instruments and four effects across four platforms.
 
 - **MPC Sample** has eleven instruments and one stereo effect. **macOS** and **Windows** each have ten instruments and Cortex Filter. [Zilla](#zilla) also has a macOS build for Apple Silicon.
-- **SP-16** with [DriftOS](https://github.com/hdslave/DriftOS) has sixteen plug-in downloads in this collection, including the [PRO1](#pro1) lead synth, the [Spirals](#spirals) shifting echo, the [Zilla](#zilla) vocoder, the [re:encode](#reencode) memory effect and the SP-16 exclusive [Kerf](#kerf).
+- **SP-16** with [DriftOS](https://github.com/hdslave/DriftOS) has seventeen plug-in downloads in this collection, including the [Mist](#mist) Super Saw synth, the [PRO1](#pro1) lead synth, the [Spirals](#spirals) shifting echo, the [Zilla](#zilla) vocoder, the [re:encode](#reencode) memory effect and the SP-16 exclusive [Kerf](#kerf).
 
 **[Downloads & control guides](#downloads--control-guides)** · [Installation & source](#installation--source) · [Donate](#donate)
 
@@ -67,6 +67,21 @@ Each pad plays a voiced chord. Pick one of 46 original progressions or 18 Mood s
     <td colspan="2" align="center"><a href="docs/previews/sp-16/reverie.webp"><img src="docs/previews/sp-16/reverie.webp" width="100%" alt="Reverie on SP-16. Chord pads, Mood sets, oscillators, effects and the sound browser."></a></td>
   </tr>
 </table>
+
+### [Mist](https://github.com/hdslave/hdslave-Mist-Synth)
+
+Hold a chord and drag across the oscillator pad to spread seven pitches. Drag up to morph the saws into squares. Use **XY → Shape** for a temporary sweep or edit **SHAPE** to save the point with your sound.
+
+<table>
+  <tr>
+    <td align="center"><strong>SP-16 only</strong> · XY Shape, oscillator controls, gate, filter and XY performance</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="docs/previews/sp-16/mist.webp"><img src="docs/previews/sp-16/mist.webp" width="780" alt="Mist on SP-16. The held XY point spreads the seven oscillators at 68% detune and 27% shape."></a></td>
+  </tr>
+</table>
+
+[Download Mist 0.7.0 for SP-16](https://github.com/hdslave/hdslave-Mist-Synth/releases/download/sp16-v0.7.0/Mist-0.7.0-SP-16.zip) · [Control guide](https://github.com/hdslave/hdslave-Mist-Synth/blob/sp16-v0.7.0/README.md#shaping-the-oscillators)
 
 ### [Kerf](https://github.com/hdslave/kerf)
 
@@ -364,6 +379,7 @@ Select a version for the ZIP or **Guide** for labeled controls. Some guides show
 | --- | --- | --- |
 | [Slink](#slink) | [0.9.33](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.33/hdslave-Slink-MPC-Sample-v0.9.33.zip) · [Guide](https://github.com/hdslave/hdslave-Slink-Synth/blob/v0.9.33/docs/control-guides/mpc/README.md) | [0.9.31](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/sp16-v0.9.31/Slink-0.9.31-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Slink-Synth/blob/sp16-v0.9.31/docs/slink-sp16-control-map.webp) |
 | [Reverie](#reverie) | [0.6.13](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.13/Reverie-0.6.13-MPC-Sample.zip) · [Guide](https://github.com/hdslave/hdslave-Reverie-Synth/blob/v0.6.13/docs/control-guides/mpc/README.md) | [0.4.4-sp16.35](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/sp16-v0.4.4-sp16.35/Reverie-0.4.4-sp16.35-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Reverie-Synth/blob/sp16-v0.4.4-sp16.35/docs/control-guides/sp16/README.md) |
+| [Mist](#mist) | — | [0.7.0](https://github.com/hdslave/hdslave-Mist-Synth/releases/download/sp16-v0.7.0/Mist-0.7.0-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Mist-Synth/blob/sp16-v0.7.0/README.md#shaping-the-oscillators) |
 | [Kerf](#kerf) | — | [0.6.8](https://github.com/hdslave/kerf/releases/download/v0.6.8/hdslave-Kerf-0.6.8-SP16.zip) · [Guide](https://github.com/hdslave/kerf/blob/v0.6.8/README.md#encoders) |
 | [PRO1](#pro1) | — | [1.2.0](https://github.com/hdslave/PRO8-SP16/releases/download/v1.2.0/PRO1-1.2.0-SP-16.zip) · [Guide](https://github.com/hdslave/PRO8-SP16/blob/v1.2.0/sp16/README.md#play-and-edit) |
 | [Psychic](#psychic) | [0.3.3](https://github.com/hdslave/hdslave-Psychic-Synth/releases/download/v0.3.3/hdslave-Psychic-MPC-Sample-v0.3.3.zip) · [Guide](https://github.com/hdslave/hdslave-Psychic-Synth/blob/v0.3.3/docs/control-guides/mpc/README.md) | — |
@@ -402,7 +418,9 @@ Choose CLAP or VST3 where available. The macOS builds are universal unless marke
 
 **MPC Sample** — Copy the extracted plug-in files into `Melodee/Plugins/hdslave/` on the microSD card. Keep Slink’s filename, `hdslave TB-MPC-3-P-0.clap`, so existing projects can find it. On an instrument track in hdslaveOS, press **B1** on Stage to switch from **PRESETS** to **PANEL**. Load Cortex Filter in an FX slot.
 
-**SP-16** — Unzip the package on your computer. For Fonic 0.2.1, PRO1 1.2.0, Reverie 0.4.4-sp16.35, re:encode 0.1.0 and Spirals 0.2.0, copy the `.clap` file and its matching folder into the stick’s existing `Plugins/` folder. For packages that already contain a `Plugins/` folder, copy its contents into the same folder on the stick. In DriftOS, choose **Track Type → Plugin → Select Plugin**, select the instrument and choose **Open UI**. For Cortex Filter, Zilla, re:encode or Spirals, tap **+ ADD** in the Device Rack and choose **PLUGIN** in SELECT FX. To use an effect on a send or the master, press **SEND** or **MASTER** in the rack editor, select an empty device and press **FX**. Compatible freesp16 builds offer **Plugin** in an FX1, FX2, Send or Master slot.
+**SP-16** — Unzip the package on your computer. For Fonic 0.2.1, Mist 0.7.0, PRO1 1.2.0, Reverie 0.4.4-sp16.35, re:encode 0.1.0 and Spirals 0.2.0, copy the `.clap` file and its matching folder into the stick’s existing `Plugins/` folder. For packages that already contain a `Plugins/` folder, copy its contents into the same folder on the stick. In DriftOS, choose **Track Type → Plugin → Select Plugin**, select the instrument and choose **Open UI**. For Cortex Filter, Zilla, re:encode or Spirals, tap **+ ADD** in the Device Rack and choose **PLUGIN** in SELECT FX. To use an effect on a send or the master, press **SEND** or **MASTER** in the rack editor, select an empty device and press **FX**. Compatible freesp16 builds offer **Plugin** in an FX1, FX2, Send or Master slot.
+
+**Upgrading Mist** — Back up projects and presets before installing 0.7.0. Opening earlier projects requires [DriftOS with plug-in ID migration](https://github.com/hdslave/DriftOS/commit/72649a1a60a67cca99ad7870d1e2219bd3dfb31e). For existing projects on DriftOS 0.0.7, keep [Mist 0.6.6](https://github.com/hdslave/hdslave-Mist-Synth/releases/tag/sp16-v0.6.6).
 
 **Moving from PRO8 to PRO1** — Back up your projects and move `PRO8.clap` off the stick before installing `PRO1.clap`. The two share a plug-in ID. PRO8 cannot read new PRO1 saves.
 
