@@ -1,9 +1,9 @@
 # hdslave Synths & Drum Machines
 
-**Work in progress.** Thirteen instruments and four effects across four platforms.
+**Work in progress.** Fourteen instruments and four effects across four platforms.
 
 - **MPC Sample** has eleven instruments and one stereo effect. **macOS** and **Windows** each have ten instruments and Cortex Filter. [Zilla](#zilla) also has a macOS build for Apple Silicon.
-- **SP-16** with [DriftOS](https://github.com/hdslave/DriftOS) has fifteen plug-in downloads in this collection, including the [Spirals](#spirals) shifting echo, the [Zilla](#zilla) vocoder, the [re:encode](#reencode) memory effect and the SP-16 exclusive [Kerf](#kerf).
+- **SP-16** with [DriftOS](https://github.com/hdslave/DriftOS) has sixteen plug-in downloads in this collection, including the [PRO1](#pro1) lead synth, the [Spirals](#spirals) shifting echo, the [Zilla](#zilla) vocoder, the [re:encode](#reencode) memory effect and the SP-16 exclusive [Kerf](#kerf).
 
 **[Downloads & control guides](#downloads--control-guides)** · [Installation & source](#installation--source) · [Donate](#donate)
 
@@ -80,6 +80,21 @@ Build a bass or lead from two oscillators, a sub and noise. On Play, tap a wavef
     <td align="center"><a href="docs/previews/sp-16/kerf.webp"><img src="docs/previews/sp-16/kerf.webp" width="1600" alt="Kerf on SP-16. Play shows the oscillators, filter and amp envelope. Edit shows the Sound bank and its six encoder assignments."></a></td>
   </tr>
 </table>
+
+### [PRO1](https://github.com/hdslave/PRO8-SP16)
+
+Play a legato line with two oscillators and a triangle sub. Release the second key to return to the first, or turn **Voice → Voices** up to four for chords. All 100 factory patches keep your voice setting.
+
+<table>
+  <tr>
+    <td align="center"><strong>SP-16 only</strong> · Voice, Mixer, Filter, Poly-Mod and FX Mix</td>
+  </tr>
+  <tr>
+    <td align="center"><a href="docs/previews/sp-16/pro1.webp"><img src="docs/previews/sp-16/pro1.webp" width="780" alt="PRO1 on SP-16. The panel tour starts in mono, shows the sub and high-pass controls, then switches to four voices."></a></td>
+  </tr>
+</table>
+
+[Download PRO1 1.2.0 for SP-16](https://github.com/hdslave/PRO8-SP16/releases/download/v1.2.0/PRO1-1.2.0-SP-16.zip) · [Control guide](https://github.com/hdslave/PRO8-SP16/blob/v1.2.0/sp16/README.md)
 
 ### [Psychic](https://github.com/hdslave/hdslave-Psychic-Synth)
 
@@ -350,6 +365,7 @@ Select a version for the ZIP or **Guide** for labeled controls. Some guides show
 | [Slink](#slink) | [0.9.33](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.33/hdslave-Slink-MPC-Sample-v0.9.33.zip) · [Guide](https://github.com/hdslave/hdslave-Slink-Synth/blob/v0.9.33/docs/control-guides/mpc/README.md) | [0.9.31](https://github.com/hdslave/hdslave-Slink-Synth/releases/download/sp16-v0.9.31/Slink-0.9.31-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Slink-Synth/blob/sp16-v0.9.31/docs/slink-sp16-control-map.webp) |
 | [Reverie](#reverie) | [0.6.13](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.13/Reverie-0.6.13-MPC-Sample.zip) · [Guide](https://github.com/hdslave/hdslave-Reverie-Synth/blob/v0.6.13/docs/control-guides/mpc/README.md) | [0.4.4-sp16.35](https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/sp16-v0.4.4-sp16.35/Reverie-0.4.4-sp16.35-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Reverie-Synth/blob/sp16-v0.4.4-sp16.35/docs/control-guides/sp16/README.md) |
 | [Kerf](#kerf) | — | [0.6.8](https://github.com/hdslave/kerf/releases/download/v0.6.8/hdslave-Kerf-0.6.8-SP16.zip) · [Guide](https://github.com/hdslave/kerf/blob/v0.6.8/README.md#encoders) |
+| [PRO1](#pro1) | — | [1.2.0](https://github.com/hdslave/PRO8-SP16/releases/download/v1.2.0/PRO1-1.2.0-SP-16.zip) · [Guide](https://github.com/hdslave/PRO8-SP16/blob/v1.2.0/sp16/README.md#play-and-edit) |
 | [Psychic](#psychic) | [0.3.3](https://github.com/hdslave/hdslave-Psychic-Synth/releases/download/v0.3.3/hdslave-Psychic-MPC-Sample-v0.3.3.zip) · [Guide](https://github.com/hdslave/hdslave-Psychic-Synth/blob/v0.3.3/docs/control-guides/mpc/README.md) | — |
 | [Machine](#machine) | [0.2.3](https://github.com/hdslave/hdslave-Machine/releases/download/v0.2.3/hdslave-Machine-MPC-Sample-v0.2.3.zip) · [Guide](https://github.com/hdslave/hdslave-Machine/blob/v0.2.3/docs/control-guides/mpc/README.md) | [0.2.2-sp16.1](https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.2-sp16.1/Machine-0.2.2-sp16.1-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Machine/blob/sp16-v0.2.2-sp16.1/docs/control-guides/sp16/README.md) |
 | [Nexus](#nexus) | [0.1.12](https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/v0.1.12/hdslave-Nexus-MPC-Sample-v0.1.12.zip) · [Guide](https://github.com/hdslave/hdslave-Nexus-Synth/blob/v0.1.12/docs/control-guides/mpc/README.md) | [0.1.11-sp16.1](https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/sp16-v0.1.11-sp16.1/Nexus-0.1.11-sp16.1-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Nexus-Synth/blob/sp16-v0.1.11-sp16.1/docs/control-guides/sp16/README.md) |
@@ -386,11 +402,13 @@ Choose CLAP or VST3 where available. The macOS builds are universal unless marke
 
 **MPC Sample** — Copy the extracted plug-in files into `Melodee/Plugins/hdslave/` on the microSD card. Keep Slink’s filename, `hdslave TB-MPC-3-P-0.clap`, so existing projects can find it. On an instrument track in hdslaveOS, press **B1** on Stage to switch from **PRESETS** to **PANEL**. Load Cortex Filter in an FX slot.
 
-**SP-16** — Unzip the package on your computer. For Fonic 0.2.1, Reverie 0.4.4-sp16.35, re:encode 0.1.0 and Spirals 0.1.1, copy the `.clap` file and its matching folder into the stick’s existing `Plugins/` folder. For packages that already contain a `Plugins/` folder, copy its contents into the same folder on the stick. In DriftOS, choose **Track Type → Plugin → Select Plugin**, select the instrument and choose **Open UI**. For Cortex Filter, Zilla, re:encode or Spirals, tap **+ ADD** in the Device Rack and choose **PLUGIN** in SELECT FX. To use an effect on a send or the master, press **SEND** or **MASTER** in the rack editor, select an empty device and press **FX**. Compatible freesp16 builds offer **Plugin** in an FX1, FX2, Send or Master slot.
+**SP-16** — Unzip the package on your computer. For Fonic 0.2.1, PRO1 1.2.0, Reverie 0.4.4-sp16.35, re:encode 0.1.0 and Spirals 0.1.1, copy the `.clap` file and its matching folder into the stick’s existing `Plugins/` folder. For packages that already contain a `Plugins/` folder, copy its contents into the same folder on the stick. In DriftOS, choose **Track Type → Plugin → Select Plugin**, select the instrument and choose **Open UI**. For Cortex Filter, Zilla, re:encode or Spirals, tap **+ ADD** in the Device Rack and choose **PLUGIN** in SELECT FX. To use an effect on a send or the master, press **SEND** or **MASTER** in the rack editor, select an empty device and press **FX**. Compatible freesp16 builds offer **Plugin** in an FX1, FX2, Send or Master slot.
+
+**Moving from PRO8 to PRO1** — Back up your projects and move `PRO8.clap` off the stick before installing `PRO1.clap`. The two share a plug-in ID. PRO8 cannot read new PRO1 saves.
 
 **macOS and Windows** — See the [desktop guide](https://github.com/hdslave/hdslave-Synths-and-drum-machines-Mac-Win/blob/main/docs/building.md) for installation paths.
 
-**Source** — The seventeen plug-in repositories and hdslaveOS are Git submodules. Their source can be ahead of the published downloads. To update an existing clone after pulling, run `git submodule update --init --recursive`. For a new clone, run the following command.
+**Source** — The eighteen plug-in repositories and hdslaveOS are Git submodules. Their source can be ahead of the published downloads. To update an existing clone after pulling, run `git submodule update --init --recursive`. For a new clone, run the following command.
 
 ```sh
 git clone --recurse-submodules https://github.com/hdslave/hdslave-Synths-and-Drum-Machines.git
@@ -418,4 +436,6 @@ If you'd like to support the work on these plug-ins, you can donate at [ko-fi.co
 
 Fonic, Kerf and Zilla are MIT licensed. See their licenses and third-party notices. [Fonic](https://github.com/hdslave/Fonic/blob/v0.2.1/clap/release-docs/LICENSES.txt) · [Kerf](https://github.com/hdslave/kerf/blob/v0.6.8/release-docs/LICENSES.txt) · [Zilla](https://github.com/hdslave/Zilla/blob/v0.4.5/release-docs/LICENSES.txt)
 
-The other thirteen plug-ins use the [hdslave Plug-in License](LICENSE-hdslave-plugins.txt). You may use them to make, perform, record and sell music, including paid client work, without royalties or credit to hdslave. You may share complete, unchanged official releases for free with their notices intact. Selling the software, including it in a paid product or subscription, or distributing a modified version requires prior written permission from hdslave. Third-party components keep their own licenses.
+[PRO1](https://github.com/hdslave/PRO8-SP16/blob/v1.2.0/sp16/README.md#license) builds on mtzvfilm’s PRO8 and uses GPL-3.0-or-later.
+
+The other fourteen plug-ins use the [hdslave Plug-in License](LICENSE-hdslave-plugins.txt). You may use them to make, perform, record and sell music, including paid client work, without royalties or credit to hdslave. You may share complete, unchanged official releases for free with their notices intact. Selling the software, including it in a paid product or subscription, or distributing a modified version requires prior written permission from hdslave. Third-party components keep their own licenses.

@@ -70,3 +70,7 @@
 	path = Spirals
 	url = https://github.com/hdslave/hdslave-Spirals.git
 	branch = main
+[submodule "PRO1"]
+	path = PRO1
+	url = https://github.com/hdslave/PRO8-SP16.git
+	branch = main
