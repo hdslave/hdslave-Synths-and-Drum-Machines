@@ -25,11 +25,12 @@ Select a version to open its full-size preview. The table includes the December 
 | Zilla | — | [0.4.5](sp-16/zilla.webp) | — |
 | re:encode | — | [0.1.0](sp-16/re-encode.webp) | — |
 | Spirals | — | [0.2.0](sp-16/spirals.webp) | — |
+| Smooth Drive | — | [0.1.2](sp-16/smooth-drive.png) | — |
 
 ## How the panels were captured
 
 - **MPC Sample** — The individual release plug-ins ran in the hdslaveOS 0.11.0-hdslave.1 software host. Echelon’s panel shows its 0.4.8 build, made before its first release, 0.4.10. The recordings show the 320 × 240 display during playback and editing.
-- **SP-16** — Each tour cycles through 780 × 285 screens rendered by the ARM plug-in under QEMU. The Nexus, Echelon, Foundry, MoonBass and Mystik tours come from the same SP-16 page code, built on a PC from each release’s source. The images show the plug-in canvas without the surrounding DriftOS controls.
+- **SP-16** — Each tour cycles through 780 × 285 screens rendered by the ARM plug-in under QEMU. The Nexus, Echelon, Foundry, MoonBass and Mystik tours come from the same SP-16 page code, built on a PC from each release’s source. The Smooth Drive screenshot shows the ARM release in Tape mode at full Drive. The images show the plug-in canvas without the surrounding DriftOS controls.
 - **Desktop** — The recordings show CLAP editors running on macOS. Slink, Reverie and Anvil use the desktop release versions. The other eight use the desktop source pinned by this collection.
 
-The older GIFs and alternate sizes in this directory predate this gallery. The table links directly to the current WebP files.
+The older GIFs and alternate sizes in this directory predate this gallery. The table links directly to the current WebP and PNG files.

@@ -78,3 +78,7 @@
 	path = Mist
 	url = https://github.com/hdslave/hdslave-Mist-Synth.git
 	branch = main
+[submodule "Smooth-Drive"]
+	path = Smooth-Drive
+	url = https://github.com/hdslave/SmoothDrive.git
+	branch = main
