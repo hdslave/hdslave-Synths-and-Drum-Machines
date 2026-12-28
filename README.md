@@ -365,7 +365,7 @@ Each echo shifts in frequency as it feeds back. Drag across the pad to set the d
   </tr>
 </table>
 
-[View the panel tour](docs/previews/sp-16/spirals.webp) · [Download Spirals 0.2.0 for SP-16](https://github.com/hdslave/hdslave-Spirals/releases/download/v0.2.0/Spirals-0.2.0-SP-16.zip)
+[View the panel tour](docs/previews/sp-16/spirals.webp) · [Download Spirals 0.2.1 for SP-16](https://github.com/hdslave/hdslave-Spirals/releases/download/v0.2.1/Spirals-0.2.1-SP-16.zip)
 
 ### [Smooth Drive](https://github.com/hdslave/SmoothDrive)
 
@@ -410,7 +410,7 @@ Select a version for the ZIP or **Guide** for labeled controls. Some guides show
 | [Cortex Filter](#cortex-filter) | [0.5.1](https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.5.1/hdslave-Cortex-Filter-MPC-Sample-v0.5.1.zip) · [Guide](https://github.com/hdslave/hdslave-Cortex-Filter/blob/v0.5.1/docs/control-guides/mpc/README.md) | [0.4.2](https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/sp16-v0.4.2/CortexFilter-0.4.2-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Cortex-Filter/blob/sp16-v0.4.2/docs/control-guides/sp16/README.md) |
 | [Zilla](#zilla) | — | [0.4.5](https://github.com/hdslave/Zilla/releases/download/v0.4.5/Zilla-SP16-0.4.5.zip) · [Guide](https://github.com/hdslave/Zilla/blob/v0.4.5/README.md) |
 | [re:encode](#reencode) | — | [0.1.0](https://github.com/hdslave/hdslave-re-encode/releases/download/v0.1.0/re-encode-0.1.0-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-re-encode/blob/v0.1.0/README.md) |
-| [Spirals](#spirals) | — | [0.2.0](https://github.com/hdslave/hdslave-Spirals/releases/download/v0.2.0/Spirals-0.2.0-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Spirals/blob/v0.2.0/README.md#controls) |
+| [Spirals](#spirals) | — | [0.2.1](https://github.com/hdslave/hdslave-Spirals/releases/download/v0.2.1/Spirals-0.2.1-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Spirals/blob/v0.2.1/README.md#controls) |
 | [Smooth Drive](#smooth-drive) | — | [0.1.2](https://github.com/hdslave/SmoothDrive/releases/download/v0.1.2/SmoothDrive-0.1.2-SP-16.zip) · [Guide](https://github.com/hdslave/SmoothDrive/blob/v0.1.2/docs/Guide.md) |
 
 **[MPC Sample pack of all twelve plug-ins](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/download/v1.1.0-hdslave.3/hdslave-MPC-Sample-12-Plugins-v1.1.0-hdslave.3.zip)** · [Pack contents and checksum](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/tag/v1.1.0-hdslave.3) · [hdslaveOS with plug-ins](https://github.com/hdslave/hdslaveOS/releases/latest)
@@ -434,7 +434,7 @@ Choose CLAP or VST3 where available. The macOS builds are universal unless marke
 
 **MPC Sample** — Copy the extracted plug-in files into `Melodee/Plugins/hdslave/` on the microSD card. Keep Slink’s filename, `hdslave TB-MPC-3-P-0.clap`, so existing projects can find it. On an instrument track in hdslaveOS, press **B1** on Stage to switch from **PRESETS** to **PANEL**. Load Cortex Filter in an FX slot.
 
-**SP-16** — Unzip the package on your computer. For Fonic 0.2.1, Mist 0.7.0, PRO1 1.2.0, Reverie 0.4.4-sp16.35, re:encode 0.1.0, Spirals 0.2.0 and Smooth Drive 0.1.2, copy the `.clap` file and its matching folder into the stick’s existing `Plugins/` folder. For packages that already contain a `Plugins/` folder, copy its contents into the same folder on the stick. In DriftOS, choose **Track Type → Plugin → Select Plugin**, select the instrument and choose **Open UI**. For Cortex Filter, Zilla, re:encode, Spirals or Smooth Drive, tap **+ ADD** in the Device Rack and choose **PLUGIN** in SELECT FX. To use an effect on a send or the master, press **SEND** or **MASTER** in the rack editor, select an empty device and press **FX**. Compatible freesp16 builds offer **Plugin** in an FX1, FX2, Send or Master slot.
+**SP-16** — Unzip the package on your computer. For Fonic 0.2.1, Mist 0.7.0, PRO1 1.2.0, Reverie 0.4.4-sp16.35, re:encode 0.1.0, Spirals 0.2.1 and Smooth Drive 0.1.2, copy the `.clap` file and its matching folder into the stick’s existing `Plugins/` folder. For packages that already contain a `Plugins/` folder, copy its contents into the same folder on the stick. In DriftOS, choose **Track Type → Plugin → Select Plugin**, select the instrument and choose **Open UI**. For Cortex Filter, Zilla, re:encode, Spirals or Smooth Drive, tap **+ ADD** in the Device Rack and choose **PLUGIN** in SELECT FX. To use an effect on a send or the master, press **SEND** or **MASTER** in the rack editor, select an empty device and press **FX**. Compatible freesp16 builds offer **Plugin** in an FX1, FX2, Send or Master slot.
 
 **Upgrading Mist** — Back up projects and presets before installing 0.7.0. Opening earlier projects requires [DriftOS with plug-in ID migration](https://github.com/hdslave/DriftOS/commit/72649a1a60a67cca99ad7870d1e2219bd3dfb31e). For existing projects on DriftOS 0.0.7, keep [Mist 0.6.6](https://github.com/hdslave/hdslave-Mist-Synth/releases/tag/sp16-v0.6.6).
 
