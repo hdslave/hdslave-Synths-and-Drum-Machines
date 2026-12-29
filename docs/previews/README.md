@@ -9,7 +9,7 @@ Each version opens a full-size panel. A dash means that the gallery has no previ
 | Slink | [0.9.33](mpc/slink.webp) | [0.9.34](sp-16/slink.webp) | [0.9.31](desktop/slink.webp) |
 | Reverie | [0.6.13](mpc/reverie.webp) | [0.4.4-sp16.36](sp-16/reverie.webp) | [0.3.17](desktop/reverie.webp) |
 | Late Night FM | [0.2.4](mpc/latenightfm.webp) | [0.2.4](sp-16/latenightfm.webp) | [0.2.4](desktop/latenightfm.webp) |
-| Psychic | [0.3.5](mpc/psychic.webp) | [0.3.5-sp16.1](sp-16/psychic.webp) | [0.1.6](desktop/psychic.webp) |
+| Psychic | [0.3.5](mpc/psychic.webp) | [0.3.5-sp16.2](sp-16/psychic.webp) | [0.1.6](desktop/psychic.webp) |
 | Necronomicon | [0.3.3](mpc/necronomicon.webp) | [0.3.3-sp16.8](sp-16/necronomicon.webp) | [0.1.8](desktop/necronomicon.webp) |
 | Nexus | [0.1.12](mpc/nexus.webp) | [0.1.12-sp16.2](sp-16/nexus.webp) | [0.1.11](desktop/nexus.webp) |
 | Kerf | — | [0.6.8](sp-16/kerf.webp) | — |
