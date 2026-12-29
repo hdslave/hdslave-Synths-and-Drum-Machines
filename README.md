@@ -296,6 +296,9 @@ Select a version to download the ZIP or open the guide for the controls. [Previe
 | [re:encode](#reencode) | — | [0.1.0](https://github.com/hdslave/hdslave-re-encode/releases/download/v0.1.0/re-encode-0.1.0-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-re-encode/blob/v0.1.0/README.md) |
 | [Spirals](#spirals) | — | [0.2.1](https://github.com/hdslave/Spirals/releases/download/v0.2.1/Spirals-0.2.1-SP-16.zip) · [Guide](https://github.com/hdslave/hdslave-Spirals/blob/v0.2.1/README.md) |
 | [Smooth Drive](#smooth-drive) | — | [0.1.2](https://github.com/hdslave/SmoothDrive/releases/download/v0.1.2/SmoothDrive-0.1.2-SP-16.zip) · [Guide](https://github.com/hdslave/SmoothDrive/blob/v0.1.2/README.md) |
+
+**[Download all 13 MPC Sample plug-ins](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/download/mpc-plugins-2026-12-29/hdslave-MPC-Sample-13-Plugins-2026-12-29.zip)** · [Versions and SHA-256 checksums](https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/tag/mpc-plugins-2026-12-29)
+
 ### macOS and Windows
 
 Choose the format your host supports. Mac downloads are universal unless marked Apple Silicon. Zilla needs a host that supports the SP-16 screen extension. [Desktop gallery and installation](https://github.com/hdslave/hdslave-Synths-and-drum-machines-Mac-Win).
