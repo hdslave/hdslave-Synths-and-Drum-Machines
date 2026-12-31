@@ -90,3 +90,7 @@
 	path = Cirrus
 	url = https://github.com/hdslave/Cirrus.git
 	branch = main
+[submodule "Palette"]
+	path = Palette
+	url = https://github.com/hdslave/Palette.git
+	branch = main

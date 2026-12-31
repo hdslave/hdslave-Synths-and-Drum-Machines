@@ -15,6 +15,7 @@ Each version opens a full-size panel. A dash means that the gallery has no previ
 | Kerf | — | [0.6.8](sp-16/kerf.webp) | — |
 | Mist | — | [0.7.0](sp-16/mist.webp) | — |
 | PRO1 | — | [1.3.0](sp-16/pro1.webp) | — |
+| Palette | — | [0.1.0](sp-16/palette.webp) | — |
 | Cirrus | — | [0.1.0](sp-16/cirrus.webp) | — |
 | Echelon | [0.4.13](mpc/echelon.webp) | [0.4.14](sp-16/echelon.webp) | — |
 | Machine | [0.2.18](mpc/machine.webp) | [0.2.18-sp16.1](sp-16/machine.webp) | [0.1.6](desktop/machine.webp) |
